@@ -1,0 +1,34 @@
+{
+  "_id": {
+    "$oid": "650000000000000000000002"
+  },
+  "department_id": {
+    "$oid": "650000000000000000000001"
+  },
+  "full_name": "Amina Sarsen",
+  "specialization": "Cardiology",
+  "phone": "+7 700 000 0101",
+  "work_schedule": [
+    {
+      "days": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+      ],
+      "slots": [
+        "09:00",
+        "09:30",
+        "10:00",
+        "10:30",
+        "11:00",
+        "11:30",
+        "12:00",
+        "12:30",
+        "13:00",
+        "13:30"
+      ]
+    }
+  ]
+}
