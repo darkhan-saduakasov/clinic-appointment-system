@@ -1,0 +1,852 @@
+[
+  {
+    "_id": {
+      "$oid": "660000000000000002000001"
+    },
+    "department_id": {
+      "$oid": "660000000000000001000001"
+    },
+    "full_name": "Amina Sarsen",
+    "specialization": "Cardiology",
+    "phone": "+7 000 000 0001",
+    "work_schedule": [
+      {
+        "days": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday"
+        ],
+        "slots": [
+          "09:00",
+          "09:30",
+          "10:00",
+          "10:30",
+          "11:00",
+          "11:30",
+          "12:00",
+          "12:30",
+          "13:00",
+          "13:30"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000002000002"
+    },
+    "department_id": {
+      "$oid": "660000000000000001000001"
+    },
+    "full_name": "Arman Nurlan",
+    "specialization": "Cardiology",
+    "phone": "+7 000 000 0002",
+    "work_schedule": [
+      {
+        "days": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday"
+        ],
+        "slots": [
+          "10:00",
+          "10:30",
+          "11:00",
+          "11:30",
+          "12:00",
+          "12:30",
+          "13:00",
+          "13:30",
+          "14:00",
+          "14:30"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000002000003"
+    },
+    "department_id": {
+      "$oid": "660000000000000001000001"
+    },
+    "full_name": "Dana Omarov",
+    "specialization": "Cardiology",
+    "phone": "+7 000 000 0003",
+    "work_schedule": [
+      {
+        "days": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday"
+        ],
+        "slots": [
+          "13:00",
+          "13:30",
+          "14:00",
+          "14:30",
+          "15:00",
+          "15:30",
+          "16:00",
+          "16:30",
+          "17:00",
+          "17:30"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000002000004"
+    },
+    "department_id": {
+      "$oid": "660000000000000001000001"
+    },
+    "full_name": "Dias Abayev",
+    "specialization": "Cardiology",
+    "phone": "+7 000 000 0004",
+    "work_schedule": [
+      {
+        "days": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday"
+        ],
+        "slots": [
+          "09:00",
+          "09:30",
+          "10:00",
+          "10:30",
+          "11:00",
+          "11:30",
+          "12:00",
+          "12:30",
+          "13:00",
+          "13:30"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000002000005"
+    },
+    "department_id": {
+      "$oid": "660000000000000001000001"
+    },
+    "full_name": "Aruzhan Iskakov",
+    "specialization": "Cardiology",
+    "phone": "+7 000 000 0005",
+    "work_schedule": [
+      {
+        "days": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday"
+        ],
+        "slots": [
+          "10:00",
+          "10:30",
+          "11:00",
+          "11:30",
+          "12:00",
+          "12:30",
+          "13:00",
+          "13:30",
+          "14:00",
+          "14:30"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000002000006"
+    },
+    "department_id": {
+      "$oid": "660000000000000001000002"
+    },
+    "full_name": "Alikhan Tulegen",
+    "specialization": "Neurology",
+    "phone": "+7 000 000 0006",
+    "work_schedule": [
+      {
+        "days": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday"
+        ],
+        "slots": [
+          "13:00",
+          "13:30",
+          "14:00",
+          "14:30",
+          "15:00",
+          "15:30",
+          "16:00",
+          "16:30",
+          "17:00",
+          "17:30"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000002000007"
+    },
+    "department_id": {
+      "$oid": "660000000000000001000002"
+    },
+    "full_name": "Aigerim Kamalov",
+    "specialization": "Neurology",
+    "phone": "+7 000 000 0007",
+    "work_schedule": [
+      {
+        "days": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday"
+        ],
+        "slots": [
+          "09:00",
+          "09:30",
+          "10:00",
+          "10:30",
+          "11:00",
+          "11:30",
+          "12:00",
+          "12:30",
+          "13:00",
+          "13:30"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000002000008"
+    },
+    "department_id": {
+      "$oid": "660000000000000001000002"
+    },
+    "full_name": "Daniyar Akhmetov",
+    "specialization": "Neurology",
+    "phone": "+7 000 000 0008",
+    "work_schedule": [
+      {
+        "days": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday"
+        ],
+        "slots": [
+          "10:00",
+          "10:30",
+          "11:00",
+          "11:30",
+          "12:00",
+          "12:30",
+          "13:00",
+          "13:30",
+          "14:00",
+          "14:30"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000002000009"
+    },
+    "department_id": {
+      "$oid": "660000000000000001000002"
+    },
+    "full_name": "Madina Amanov",
+    "specialization": "Neurology",
+    "phone": "+7 000 000 0009",
+    "work_schedule": [
+      {
+        "days": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday"
+        ],
+        "slots": [
+          "13:00",
+          "13:30",
+          "14:00",
+          "14:30",
+          "15:00",
+          "15:30",
+          "16:00",
+          "16:30",
+          "17:00",
+          "17:30"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "66000000000000000200000a"
+    },
+    "department_id": {
+      "$oid": "660000000000000001000002"
+    },
+    "full_name": "Nursultan Zhaksy",
+    "specialization": "Neurology",
+    "phone": "+7 000 000 0010",
+    "work_schedule": [
+      {
+        "days": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday"
+        ],
+        "slots": [
+          "09:00",
+          "09:30",
+          "10:00",
+          "10:30",
+          "11:00",
+          "11:30",
+          "12:00",
+          "12:30",
+          "13:00",
+          "13:30"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "66000000000000000200000b"
+    },
+    "department_id": {
+      "$oid": "660000000000000001000003"
+    },
+    "full_name": "Ayan Saken",
+    "specialization": "General Practice",
+    "phone": "+7 000 000 0011",
+    "work_schedule": [
+      {
+        "days": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday"
+        ],
+        "slots": [
+          "10:00",
+          "10:30",
+          "11:00",
+          "11:30",
+          "12:00",
+          "12:30",
+          "13:00",
+          "13:30",
+          "14:00",
+          "14:30"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "66000000000000000200000c"
+    },
+    "department_id": {
+      "$oid": "660000000000000001000003"
+    },
+    "full_name": "Kamila Zhanibek",
+    "specialization": "General Practice",
+    "phone": "+7 000 000 0012",
+    "work_schedule": [
+      {
+        "days": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday"
+        ],
+        "slots": [
+          "13:00",
+          "13:30",
+          "14:00",
+          "14:30",
+          "15:00",
+          "15:30",
+          "16:00",
+          "16:30",
+          "17:00",
+          "17:30"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "66000000000000000200000d"
+    },
+    "department_id": {
+      "$oid": "660000000000000001000003"
+    },
+    "full_name": "Aliya Sarsen",
+    "specialization": "General Practice",
+    "phone": "+7 000 000 0013",
+    "work_schedule": [
+      {
+        "days": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday"
+        ],
+        "slots": [
+          "09:00",
+          "09:30",
+          "10:00",
+          "10:30",
+          "11:00",
+          "11:30",
+          "12:00",
+          "12:30",
+          "13:00",
+          "13:30"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "66000000000000000200000e"
+    },
+    "department_id": {
+      "$oid": "660000000000000001000003"
+    },
+    "full_name": "Samat Nurlan",
+    "specialization": "General Practice",
+    "phone": "+7 000 000 0014",
+    "work_schedule": [
+      {
+        "days": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday"
+        ],
+        "slots": [
+          "10:00",
+          "10:30",
+          "11:00",
+          "11:30",
+          "12:00",
+          "12:30",
+          "13:00",
+          "13:30",
+          "14:00",
+          "14:30"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "66000000000000000200000f"
+    },
+    "department_id": {
+      "$oid": "660000000000000001000003"
+    },
+    "full_name": "Miras Omarov",
+    "specialization": "General Practice",
+    "phone": "+7 000 000 0015",
+    "work_schedule": [
+      {
+        "days": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday"
+        ],
+        "slots": [
+          "13:00",
+          "13:30",
+          "14:00",
+          "14:30",
+          "15:00",
+          "15:30",
+          "16:00",
+          "16:30",
+          "17:00",
+          "17:30"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000002000010"
+    },
+    "department_id": {
+      "$oid": "660000000000000001000004"
+    },
+    "full_name": "Amina Abayev",
+    "specialization": "Pediatrics",
+    "phone": "+7 000 000 0016",
+    "work_schedule": [
+      {
+        "days": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday"
+        ],
+        "slots": [
+          "09:00",
+          "09:30",
+          "10:00",
+          "10:30",
+          "11:00",
+          "11:30",
+          "12:00",
+          "12:30",
+          "13:00",
+          "13:30"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000002000011"
+    },
+    "department_id": {
+      "$oid": "660000000000000001000004"
+    },
+    "full_name": "Arman Iskakov",
+    "specialization": "Pediatrics",
+    "phone": "+7 000 000 0017",
+    "work_schedule": [
+      {
+        "days": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday"
+        ],
+        "slots": [
+          "10:00",
+          "10:30",
+          "11:00",
+          "11:30",
+          "12:00",
+          "12:30",
+          "13:00",
+          "13:30",
+          "14:00",
+          "14:30"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000002000012"
+    },
+    "department_id": {
+      "$oid": "660000000000000001000004"
+    },
+    "full_name": "Dana Tulegen",
+    "specialization": "Pediatrics",
+    "phone": "+7 000 000 0018",
+    "work_schedule": [
+      {
+        "days": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday"
+        ],
+        "slots": [
+          "13:00",
+          "13:30",
+          "14:00",
+          "14:30",
+          "15:00",
+          "15:30",
+          "16:00",
+          "16:30",
+          "17:00",
+          "17:30"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000002000013"
+    },
+    "department_id": {
+      "$oid": "660000000000000001000004"
+    },
+    "full_name": "Dias Kamalov",
+    "specialization": "Pediatrics",
+    "phone": "+7 000 000 0019",
+    "work_schedule": [
+      {
+        "days": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday"
+        ],
+        "slots": [
+          "09:00",
+          "09:30",
+          "10:00",
+          "10:30",
+          "11:00",
+          "11:30",
+          "12:00",
+          "12:30",
+          "13:00",
+          "13:30"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000002000014"
+    },
+    "department_id": {
+      "$oid": "660000000000000001000004"
+    },
+    "full_name": "Aruzhan Akhmetov",
+    "specialization": "Pediatrics",
+    "phone": "+7 000 000 0020",
+    "work_schedule": [
+      {
+        "days": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday"
+        ],
+        "slots": [
+          "10:00",
+          "10:30",
+          "11:00",
+          "11:30",
+          "12:00",
+          "12:30",
+          "13:00",
+          "13:30",
+          "14:00",
+          "14:30"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000002000015"
+    },
+    "department_id": {
+      "$oid": "660000000000000001000005"
+    },
+    "full_name": "Alikhan Amanov",
+    "specialization": "Dermatology",
+    "phone": "+7 000 000 0021",
+    "work_schedule": [
+      {
+        "days": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday"
+        ],
+        "slots": [
+          "13:00",
+          "13:30",
+          "14:00",
+          "14:30",
+          "15:00",
+          "15:30",
+          "16:00",
+          "16:30",
+          "17:00",
+          "17:30"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000002000016"
+    },
+    "department_id": {
+      "$oid": "660000000000000001000005"
+    },
+    "full_name": "Aigerim Zhaksy",
+    "specialization": "Dermatology",
+    "phone": "+7 000 000 0022",
+    "work_schedule": [
+      {
+        "days": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday"
+        ],
+        "slots": [
+          "09:00",
+          "09:30",
+          "10:00",
+          "10:30",
+          "11:00",
+          "11:30",
+          "12:00",
+          "12:30",
+          "13:00",
+          "13:30"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000002000017"
+    },
+    "department_id": {
+      "$oid": "660000000000000001000005"
+    },
+    "full_name": "Daniyar Saken",
+    "specialization": "Dermatology",
+    "phone": "+7 000 000 0023",
+    "work_schedule": [
+      {
+        "days": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday"
+        ],
+        "slots": [
+          "10:00",
+          "10:30",
+          "11:00",
+          "11:30",
+          "12:00",
+          "12:30",
+          "13:00",
+          "13:30",
+          "14:00",
+          "14:30"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000002000018"
+    },
+    "department_id": {
+      "$oid": "660000000000000001000005"
+    },
+    "full_name": "Madina Zhanibek",
+    "specialization": "Dermatology",
+    "phone": "+7 000 000 0024",
+    "work_schedule": [
+      {
+        "days": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday"
+        ],
+        "slots": [
+          "13:00",
+          "13:30",
+          "14:00",
+          "14:30",
+          "15:00",
+          "15:30",
+          "16:00",
+          "16:30",
+          "17:00",
+          "17:30"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "660000000000000002000019"
+    },
+    "department_id": {
+      "$oid": "660000000000000001000005"
+    },
+    "full_name": "Nursultan Sarsen",
+    "specialization": "Dermatology",
+    "phone": "+7 000 000 0025",
+    "work_schedule": [
+      {
+        "days": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday"
+        ],
+        "slots": [
+          "09:00",
+          "09:30",
+          "10:00",
+          "10:30",
+          "11:00",
+          "11:30",
+          "12:00",
+          "12:30",
+          "13:00",
+          "13:30"
+        ]
+      }
+    ]
+  }
+]

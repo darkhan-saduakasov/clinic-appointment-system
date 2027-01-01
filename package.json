@@ -1,0 +1,12 @@
+{
+  "name": "clinic-appointment-system",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "read": "node app/read_schedule.js",
+    "write": "node app/book_appointment.js"
+  },
+  "dependencies": {
+    "mongodb": "^8.0.0"
+  }
+}
